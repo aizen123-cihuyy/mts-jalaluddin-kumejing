@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeri | MTs Jalaluddin Kumejing</title><meta name="description" content="Galeri foto kegiatan belajar, ekstrakurikuler, keagamaan, acara, dan fasilitas MTs Jalaluddin Kumejing.">
+<!-- Favicon placeholder: ganti dengan logo sekolah (assets/img/logo.png) -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Palet tema: ubah warna 'brand' (hijau) dan 'gold' (aksen) di sini -->
+<script>tailwind.config={theme:{extend:{colors:{brand:{50:'#ecfdf5',100:'#d1fae5',300:'#6ee7b7',400:'#34d399',500:'#10b981',600:'#059669',700:'#047857',800:'#065f46',900:'#064e3b',950:'#022c22'},gold:{300:'#fde68a',400:'#fbbf24',500:'#f59e0b'},cream:'#fffbeb'},fontFamily:{sans:['"Plus Jakarta Sans"','sans-serif']}}}}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-cream text-brand-950 font-sans antialiased" data-page="galeri">
+<!-- Navbar disisipkan oleh js/main.js -->
+<div id="site-header"></div>
+<main id="main">
+<!-- ===== HEADER HALAMAN ===== -->
+<header class="page-hero pt-32 pb-16 text-white relative overflow-hidden"><div class="blob w-72 h-72 bg-gold-400 -top-20 -right-10"></div>
+<div class="max-w-6xl mx-auto px-4 relative"><nav aria-label="Breadcrumb" class="text-sm text-brand-100"><a href="index.html" class="hover:text-gold-400">Beranda</a> / <span aria-current="page">Galeri</span></nav>
+<h1 class="mt-3 text-4xl md:text-6xl font-extrabold">Galeri</h1><p class="mt-3 max-w-xl text-brand-100">Momen kegiatan dan suasana di madrasah.</p></div></header>
+<section class="max-w-6xl mx-auto px-4 py-12">
+ <!-- Filter kategori -->
+ <div class="flex flex-wrap gap-2 justify-center" role="group" aria-label="Filter kategori foto">
+  <button data-filter="all" aria-pressed="true" class="px-5 py-2 rounded-full font-semibold border border-brand-600 bg-brand-700 text-white transition">Semua</button>
+  <button data-filter="0" aria-pressed="false" class="px-5 py-2 rounded-full font-semibold border border-brand-600 hover:bg-brand-100 transition">Kegiatan Belajar</button>
+  <button data-filter="1" aria-pressed="false" class="px-5 py-2 rounded-full font-semibold border border-brand-600 hover:bg-brand-100 transition">Ekstrakurikuler</button>
+  <button data-filter="2" aria-pressed="false" class="px-5 py-2 rounded-full font-semibold border border-brand-600 hover:bg-brand-100 transition">Keagamaan</button>
+  <button data-filter="3" aria-pressed="false" class="px-5 py-2 rounded-full font-semibold border border-brand-600 hover:bg-brand-100 transition">Acara Sekolah</button>
+  <button data-filter="4" aria-pressed="false" class="px-5 py-2 rounded-full font-semibold border border-brand-600 hover:bg-brand-100 transition">Fasilitas</button>
+ </div>
+ <!-- Grid foto dirender dari array FOTO di js/main.js (ganti URL dengan foto asli) -->
+ <div id="galeri-grid" class="mt-10 columns-2 md:columns-3 gap-4 [&>*]:mb-4 [&>*]:break-inside-avoid"></div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="fixed inset-0 z-[60] bg-black/90 items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+ <button id="lb-close" class="absolute top-4 right-4 w-12 h-12 text-white text-2xl" aria-label="Tutup (Esc)"><i class="fa-solid fa-xmark"></i></button>
+ <button id="lb-prev" class="absolute left-2 md:left-6 w-12 h-12 text-white text-2xl glass rounded-full" aria-label="Foto sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+ <figure class="max-w-4xl"><img id="lb-img" src="" alt="" class="max-h-[78vh] rounded-xl mx-auto"><figcaption id="lb-cap" class="mt-3 text-center text-white font-semibold"></figcaption></figure>
+ <button id="lb-next" class="absolute right-2 md:right-6 w-12 h-12 text-white text-2xl glass rounded-full" aria-label="Foto berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+</main>
+<!-- Footer disisipkan oleh js/main.js -->
+<div id="site-footer"></div>
+<script src="js/main.js"></script>
+</body></html>

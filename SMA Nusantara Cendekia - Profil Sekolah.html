@@ -795,7 +795,7 @@
       /* LOGO: isi dengan alamat gambar logo, mis. "foto/logo.png". Kosong = tampil huruf J. */
       const LOGO = "";
       if (LOGO) {
-        $("#logo").innerHTML = `<img src="${LOGO}" alt="Logo MTs Jalaluddin Kumejing" class="w-full h-full object-cover">`;
+        $("#logo").innerHTML = `<img src="${p.jfif}" alt="Logo MTs Jalaluddin Kumejing" class="w-full h-full object-cover">`;
         const fav = document.createElement("link");
         fav.rel = "icon";
         fav.href = LOGO;
@@ -863,7 +863,7 @@
       const av = (p, i, big) => {
         const sz = big ? "w-28 h-28 rounded-3xl" : "w-14 h-14 rounded-full";
         return p[2]
-          ? `<img src="${p[2]}" alt="Foto ${p[0]}" class="${sz} object-cover border-[3px] border-ink">`
+          ? `<img src="${p[p.jfif]}" alt="Foto ${p[0]}" class="${sz} object-cover border-[3px] border-ink">`
           : `<div class="${sz} ${big ? "text-4xl" : "text-xl"} border-[3px] border-ink grid place-items-center font-d font-extrabold dark-ink" style="background:${C[i % 4]}">${ini(p[0])}</div>`;
       };
       const card = (p, i, big, a = "") =>
