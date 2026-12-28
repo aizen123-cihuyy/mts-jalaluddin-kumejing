@@ -8,7 +8,7 @@ document.addEventListener("error", e => { const t = e.target; if (t.tagName === 
 /* ===== Data (sesuai data sekolah; jangan ubah ejaan/gelar) ===== */
 const KEPSEK = "Siti Maesaroh, S.Pd";
 const TU = ["Tri Wahyuni"];
-const GURU = ["Siti Maesaroh, S.Pd","Ahmad Badrudin, S.Pd.I., M.Pd","Muh. Musyafa, M.Pd","Dewi Afriani, S.Pd","Neli Mahmudah, S.Pd","Surati","Indah Fitriyah","Malin Munajah","Kurniawati, S.Pd","Yogi Nur Azizah, A.Md.Kom"];
+const GURU = ["Ahmad Badrudin, S.Pd.I., M.Pd","Muh. Musyafa, M.Pd","Dewi Afriani, S.Pd","Neli Mahmudah, S.Pd","Surati","Indah Fitriyah","Malin Munajah","Kurniawati, S.Pd","Yogi Nur Azizah, A.Md.Kom"];
 /* Foto placeholder: ganti dengan foto asli, mis. assets/img/guru-1.jpg */
 const foto = (seed, w = 400, h = 400) => `https://picsum.photos/seed/${seed}/${w}/${h}`;
 
@@ -22,7 +22,7 @@ document.getElementById("site-header").innerHTML = `
   <ul class="hidden md:flex gap-1">${MENU.map(m => `<li><a href="${m[0]}" ${halaman===m[2]?'aria-current="page"':''} class="px-4 py-2 rounded-full font-semibold transition ${halaman===m[2]?'bg-brand-700 text-white':'text-brand-900 hover:bg-brand-100'}">${m[1]}</a></li>`).join("")}</ul>
   <button id="burger" class="md:hidden w-11 h-11 rounded-lg text-brand-800 text-xl" aria-label="Buka menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
  </nav>
- <ul id="menu-m" class="hidden md:hidden px-4 pb-4 space-y-1">${MENU.map(m => `<li><a href="${m[0]}" class="block px-4 py-3 rounded-xl font-semibold ${halaman===m[2]?'bg-brand-700 text-white':'text-brand-900 bg-brand-50'}">${m[1]}</a></li>`).join("")}</ul>
+ <ul id="menu-m" class="hidden md:hidden px-4 pb-4 space-y-1">${MENU.map(m => `<li><a href="${m[0]}" ${halaman===m[2]?'aria-current="page"':''} class="block px-4 py-3 rounded-xl font-semibold ${halaman===m[2]?'bg-brand-700 text-white':'text-brand-900 bg-brand-50'}">${m[1]}</a></li>`).join("")}</ul>
 </header>`;
 document.getElementById("site-footer").innerHTML = `
 <footer class="relative bg-brand-950 text-brand-100 pola overflow-hidden">
@@ -45,7 +45,7 @@ if (org) {
     <h3 class="mt-3 font-bold text-brand-900 text-sm md:text-base">${nama}</h3><p class="text-xs text-brand-700 font-semibold">${peran}</p></article>`;
   org.innerHTML = `<div class="flex justify-center reveal">${kartu(KEPSEK,"Kepala Sekolah","kepsek",true)}</div><div class="garis-v"></div>
    <div class="flex justify-center gap-4 reveal">${TU.map((n,i)=>kartu(n,"Tenaga Kependidikan (TU)","tu"+i,true)).join("")}</div><div class="garis-v"></div>
-   <div class="org-grid grid grid-cols-2 md:grid-cols-5 gap-4 reveal">${GURU.map((n,i)=>kartu(n,"Guru","guru"+i)).join("")}</div>`;
+   <div class="org-grid grid grid-cols-2 md:grid-cols-3 gap-4 reveal">${GURU.map((n,i)=>kartu(n,"Guru","guru"+i)).join("")}</div>`;
 }
 
 /* ===== Galeri: filter + lightbox (galeri.html) ===== */
