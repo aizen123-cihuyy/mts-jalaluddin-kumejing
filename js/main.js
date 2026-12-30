@@ -5,7 +5,7 @@ const NOMOR_WA = "082136309792"; // [ISI_NOMOR_WA]
 const FALLBACK =
   "data:image/svg+xml;utf8," +
   encodeURIComponent(
-    "<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%' height='100%' fill='#d1fae5'/><text x='50%' y='52%' font-size='80' text-anchor='middle'>🕌</text></svg>",
+    "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕌</text></svg>",
   );
 document.addEventListener(
   "error",
@@ -48,7 +48,7 @@ const halaman = document.body.dataset.page;
 document.getElementById("site-header").innerHTML = `
 <header class="fixed top-0 inset-x-0 z-50 glass-light shadow-sm">
  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="Navigasi utama">
-  <a href="index.html" class="font-extrabold text-brand-800 text-lg flex items-center gap-2"><span class="text-2xl" aria-hidden="true">🕌</span> MTs Jalaluddin</a>
+  <a href="index.html" class="font-extrabold text-brand-800 text-lg flex items-center gap-2"><span class="text-2xl" aria-hidden="true"><img src="img/logo.png" alt="Logo MTs Jalaluddin" class="w-10 h-10"></span> MTs Jalaluddin</a>
   <ul class="hidden md:flex gap-1">${MENU.map((m) => `<li><a href="${m[0]}" ${halaman === m[2] ? 'aria-current="page"' : ""} class="px-4 py-2 rounded-full font-semibold transition ${halaman === m[2] ? "bg-brand-700 text-white" : "text-brand-900 hover:bg-brand-100"}">${m[1]}</a></li>`).join("")}</ul>
   <button id="burger" class="md:hidden w-11 h-11 rounded-lg text-brand-800 text-xl" aria-label="Buka menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
  </nav>
@@ -58,7 +58,7 @@ document.getElementById("site-footer").innerHTML = `
 <footer class="relative bg-brand-950 text-brand-100 pola overflow-hidden">
  <div class="max-w-6xl mx-auto px-4 py-12 grid gap-8 md:grid-cols-3">
   <div><h2 class="text-xl font-extrabold text-gold-400">MTs Jalaluddin Kumejing</h2><p class="mt-2 text-sm text-brand-100/80">Madrasah Tsanawiyah swasta, NPSN 69928149. Mendidik generasi beriman, berilmu, dan berakhlak mulia.</p></div>
-  <div><h2 class="font-bold text-white">Menu</h2><ul class="mt-2 space-y-1 text-sm">${MENU.map((m) => `<li><a class="hover:text-gold-400" href="${m[0]}">${m[1]}</a></li>`).join("")}</ul></div>
+  <div><h2 class="font-bold text-white">Menu</h2><ul class="mt-2 space-y=1 text-sm">${MENU.map((m) => `<li><a class="hover:text-gold-400" href="${m[0]}">${m[1]}</a></li>`).join("")}</ul></div>
   <div><h2 class="font-bold text-white">Alamat</h2><p class="mt-2 text-sm">RT 09 RW 02, Desa Kumejing, Kec. Wadaslintang, Kab. Wonosobo, Jawa Tengah</p></div>
  </div>
  <p class="text-center text-xs py-4 border-t border-white/10">© <span id="thn"></span> MTs Jalaluddin Kumejing. Seluruh hak cipta dilindungi.</p>
