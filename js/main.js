@@ -64,16 +64,17 @@ if (grid) {
     const v = b.dataset.filter;
     grid.querySelectorAll(".g-item").forEach(g => { const sembunyi = v !== "all" && g.dataset.kat !== v; g.classList.toggle("hide", sembunyi); if (!sembunyi) { g.style.opacity = 0; g.style.transform = "scale(.92)"; requestAnimationFrame(() => requestAnimationFrame(() => { g.style.opacity = 1; g.style.transform = "none"; })); } });
   }));
-  const lb = document.getElementById("lightbox"), lbImg = document.getElementById("lb-img"), lbCap = document.getElementById("lb-cap"); let idx = 0;
+  const lb = document.getElementById("lightbox"), lbImg = document.getElementById("lb-img"), lbCap = document.getElementById("lb-cap"), lbClose = document.getElementById("lb-close"); let idx = 0, pemicu = null;
   const tampak = () => [...grid.querySelectorAll(".g-item:not(.hide)")];
-  const buka = i => { const l = tampak(); idx = (i + l.length) % l.length; const g = l[idx]; lbImg.src = g.querySelector("img").src; lbImg.alt = g.querySelector("img").alt; lbCap.textContent = g.querySelector("figcaption").textContent; lb.classList.add("open"); };
+  const buka = i => { const l = tampak(); idx = (i + l.length) % l.length; const g = l[idx]; lbImg.src = g.querySelector("img").src; lbImg.alt = g.querySelector("img").alt; lbCap.textContent = g.querySelector("figcaption").textContent; if (!lb.classList.contains("open")) { pemicu = document.activeElement; lb.classList.add("open"); lbClose.focus(); } };
+  const tutup = () => { if (!lb.classList.contains("open")) return; lb.classList.remove("open"); if (pemicu && typeof pemicu.focus === "function") pemicu.focus(); pemicu = null; };
   grid.addEventListener("click", e => { const g = e.target.closest(".g-item"); if (g) buka(tampak().indexOf(g)); });
-  grid.addEventListener("keydown", e => { if (e.key === "Enter") { const g = e.target.closest(".g-item"); if (g) buka(tampak().indexOf(g)); } });
-  document.getElementById("lb-close").onclick = () => lb.classList.remove("open");
+  grid.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { const g = e.target.closest(".g-item"); if (g) { e.preventDefault(); buka(tampak().indexOf(g)); } } });
+  lbClose.onclick = tutup;
   document.getElementById("lb-next").onclick = () => buka(idx + 1);
   document.getElementById("lb-prev").onclick = () => buka(idx - 1);
-  lb.addEventListener("click", e => { if (e.target === lb) lb.classList.remove("open"); });
-  document.addEventListener("keydown", e => { if (!lb.classList.contains("open")) return; if (e.key === "Escape") lb.classList.remove("open"); if (e.key === "ArrowRight") buka(idx + 1); if (e.key === "ArrowLeft") buka(idx - 1); });
+  lb.addEventListener("click", e => { if (e.target === lb) tutup(); });
+  document.addEventListener("keydown", e => { if (!lb.classList.contains("open")) return; if (e.key === "Escape") tutup(); if (e.key === "ArrowRight") buka(idx + 1); if (e.key === "ArrowLeft") buka(idx - 1); });
 }
 
 /* ===== Form kontak -> WhatsApp ===== */
