@@ -1,59 +1,251 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id" class="scroll-smooth">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kontak | MTs Jalaluddin Kumejing</title><meta name="description" content="Hubungi MTs Jalaluddin Kumejing lewat WhatsApp, lihat alamat dan peta lokasi.">
-<link rel="canonical" href="https://mts-jalaluddin-kumejing.vercel.app/kontak.html">
-<meta property="og:type" content="website"><meta property="og:locale" content="id_ID"><meta property="og:site_name" content="MTs Jalaluddin Kumejing">
-<meta property="og:title" content="Kontak | MTs Jalaluddin Kumejing"><meta property="og:description" content="Hubungi MTs Jalaluddin Kumejing lewat WhatsApp, lihat alamat dan peta lokasi.">
-<meta property="og:url" content="https://mts-jalaluddin-kumejing.vercel.app/kontak.html">
-<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Kontak | MTs Jalaluddin Kumejing"><meta name="twitter:description" content="Hubungi MTs Jalaluddin Kumejing lewat WhatsApp, lihat alamat dan peta lokasi.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"School","name":"MTs Jalaluddin Kumejing","url":"https://mts-jalaluddin-kumejing.vercel.app/","identifier":{"@type":"PropertyValue","name":"NPSN","value":"69928149"},"address":{"@type":"PostalAddress","streetAddress":"RT 09 RW 02, Desa Kumejing, Kec. Wadaslintang","addressLocality":"Wonosobo","addressRegion":"Jawa Tengah","addressCountry":"ID"}}</script>
-<!-- Favicon placeholder: ganti dengan logo sekolah (assets/img/logo.png) -->
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕌</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<!-- Palet tema: ubah warna 'brand' (hijau) dan 'gold' (aksen) di sini -->
-<script>tailwind.config={theme:{extend:{colors:{brand:{50:'#ecfdf5',100:'#d1fae5',300:'#6ee7b7',400:'#34d399',500:'#10b981',600:'#059669',700:'#047857',800:'#065f46',900:'#064e3b',950:'#022c22'},gold:{300:'#fde68a',400:'#fbbf24',500:'#f59e0b'},cream:'#fffbeb'},fontFamily:{sans:['"Plus Jakarta Sans"','sans-serif']}}}}</script>
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body class="bg-cream text-brand-950 font-sans antialiased" data-page="kontak">
-<!-- Navbar disisipkan oleh js/main.js -->
-<div id="site-header"></div>
-<main id="main">
-<!-- ===== HEADER HALAMAN ===== -->
-<header class="page-hero pt-32 pb-16 text-white relative overflow-hidden"><div class="blob w-72 h-72 bg-gold-400 -top-20 -right-10"></div>
-<div class="max-w-6xl mx-auto px-4 relative"><nav aria-label="Breadcrumb" class="text-sm text-brand-100"><a href="index.html" class="hover:text-gold-400">Beranda</a> / <span aria-current="page">Kontak</span></nav>
-<h1 class="mt-3 text-4xl md:text-6xl font-extrabold">Kontak</h1><p class="mt-3 max-w-xl text-brand-100">Kirim pertanyaan Anda, pesan akan dibuka di WhatsApp.</p></div></header>
-<section class="max-w-6xl mx-auto px-4 py-16 grid lg:grid-cols-2 gap-10">
- <!-- Info kontak -->
- <div class="space-y-4 reveal"><h2 class="text-3xl font-extrabold text-brand-800">Informasi kontak</h2>
-  <div class="glass-light rounded-2xl p-5 flex gap-4"><i class="fa-solid fa-location-dot text-2xl text-brand-600" aria-hidden="true"></i><p><b>Alamat</b><br>RT 09 RW 02, Desa Kumejing, Kec. Wadaslintang, Kab. Wonosobo, Jawa Tengah</p></div>
-  <div class="glass-light rounded-2xl p-5 flex gap-4"><i class="fa-solid fa-id-card text-2xl text-brand-600" aria-hidden="true"></i><p><b>NPSN</b><br>69928149</p></div>
-  <div class="glass-light rounded-2xl p-5 flex gap-4"><i class="fa-solid fa-clock text-2xl text-brand-600" aria-hidden="true"></i><p><b>Jam operasional</b><br>[ISI_JAM_OPERASIONAL]</p></div>
-  <div class="glass-light rounded-2xl p-5 flex gap-4"><i class="fa-brands fa-whatsapp text-2xl text-brand-600" aria-hidden="true"></i><p><b>WhatsApp</b><br>[ISI_NOMOR_WA]</p></div>
- </div>
- <!-- Formulir -> WhatsApp -->
- <form id="form-kontak" novalidate class="glass-light rounded-3xl p-6 md:p-8 space-y-4 reveal">
-  <h2 class="text-3xl font-extrabold text-brand-800">Kirim pesan</h2>
-  <div><label for="nama" class="font-semibold">Nama <span class="text-red-600">*</span></label><input id="nama" name="nama" type="text" class="mt-1 w-full rounded-xl border border-brand-300 bg-white px-4 py-3"><p id="err-nama" class="hidden text-sm text-red-700 mt-1">Nama wajib diisi.</p></div>
-  <div><label for="asal" class="font-semibold">Asal/Instansi (opsional)</label><input id="asal" name="asal" type="text" class="mt-1 w-full rounded-xl border border-brand-300 bg-white px-4 py-3"></div>
-  <div><label for="hp" class="font-semibold">Nomor HP (opsional)</label><input id="hp" name="hp" type="tel" class="mt-1 w-full rounded-xl border border-brand-300 bg-white px-4 py-3"></div>
-  <div><label for="subjek" class="font-semibold">Subjek <span class="text-red-600">*</span></label><input id="subjek" name="subjek" type="text" class="mt-1 w-full rounded-xl border border-brand-300 bg-white px-4 py-3"><p id="err-subjek" class="hidden text-sm text-red-700 mt-1">Subjek wajib diisi.</p></div>
-  <div><label for="pesan" class="font-semibold">Pesan <span class="text-red-600">*</span></label><textarea id="pesan" name="pesan" rows="4" class="mt-1 w-full rounded-xl border border-brand-300 bg-white px-4 py-3"></textarea><p id="err-pesan" class="hidden text-sm text-red-700 mt-1">Pesan wajib diisi.</p></div>
-  <button type="submit" class="w-full bg-brand-700 text-white font-bold py-3 rounded-full hover:bg-brand-800 transition"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Kirim lewat WhatsApp</button>
- </form>
-</section>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kontak | MTs Jalaluddin Kumejing</title>
+    <meta
+      name="description"
+      content="Hubungi MTs Jalaluddin Kumejing lewat WhatsApp, lihat alamat dan peta lokasi."
+    />
+    <link
+      rel="canonical"
+      href="https://mts-jalaluddin-kumejing.vercel.app/kontak.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="MTs Jalaluddin Kumejing" />
+    <meta property="og:title" content="Kontak | MTs Jalaluddin Kumejing" />
+    <meta
+      property="og:description"
+      content="Hubungi MTs Jalaluddin Kumejing lewat WhatsApp, lihat alamat dan peta lokasi."
+    />
+    <meta
+      property="og:url"
+      content="https://mts-jalaluddin-kumejing.vercel.app/kontak.html"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Kontak | MTs Jalaluddin Kumejing" />
+    <meta
+      name="twitter:description"
+      content="Hubungi MTs Jalaluddin Kumejing lewat WhatsApp, lihat alamat dan peta lokasi."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "School",
+        "name": "MTs Jalaluddin Kumejing",
+        "url": "https://mts-jalaluddin-kumejing.vercel.app/",
+        "identifier": {
+          "@type": "PropertyValue",
+          "name": "NPSN",
+          "value": "69928149"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "RT 09 RW 02, Desa Kumejing, Kec. Wadaslintang",
+          "addressLocality": "Wonosobo",
+          "addressRegion": "Jawa Tengah",
+          "addressCountry": "ID"
+        }
+      }
+    </script>
+    <!-- Favicon placeholder: ganti dengan logo sekolah (assets/img/logo.png) -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕌</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <!-- Palet tema: ubah warna 'brand' (hijau) dan 'gold' (aksen) di sini -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: "#ecfdf5",
+                100: "#d1fae5",
+                300: "#6ee7b7",
+                400: "#34d399",
+                500: "#10b981",
+                600: "#059669",
+                700: "#047857",
+                800: "#065f46",
+                900: "#064e3b",
+                950: "#022c22",
+              },
+              gold: { 300: "#fde68a", 400: "#fbbf24", 500: "#f59e0b" },
+              cream: "#fffbeb",
+            },
+            fontFamily: { sans: ['"Plus Jakarta Sans"', "sans-serif"] },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body
+    class="bg-cream text-brand-950 font-sans antialiased"
+    data-page="kontak"
+  >
+    <!-- Navbar disisipkan oleh js/main.js -->
+    <div id="site-header"></div>
+    <main id="main">
+      <!-- ===== HEADER HALAMAN ===== -->
+      <header class="page-hero pt-32 pb-16 text-white relative overflow-hidden">
+        <div class="blob w-72 h-72 bg-gold-400 -top-20 -right-10"></div>
+        <div class="max-w-6xl mx-auto px-4 relative">
+          <nav aria-label="Breadcrumb" class="text-sm text-brand-100">
+            <a href="index.html" class="hover:text-gold-400">Beranda</a> /
+            <span aria-current="page">Kontak</span>
+          </nav>
+          <h1 class="mt-3 text-4xl md:text-6xl font-extrabold">Kontak</h1>
+          <p class="mt-3 max-w-xl text-brand-100">
+            Kirim pertanyaan Anda, pesan akan dibuka di WhatsApp.
+          </p>
+        </div>
+      </header>
+      <section class="max-w-6xl mx-auto px-4 py-16 grid lg:grid-cols-2 gap-10">
+        <!-- Info kontak -->
+        <div class="space-y-4 reveal">
+          <h2 class="text-3xl font-extrabold text-brand-800">
+            Informasi kontak
+          </h2>
+          <div class="glass-light rounded-2xl p-5 flex gap-4">
+            <i
+              class="fa-solid fa-location-dot text-2xl text-brand-600"
+              aria-hidden="true"
+            ></i>
+            <p>
+              <b>Alamat</b><br />RT 09 RW 02, Desa Kumejing, Kec. Wadaslintang,
+              Kab. Wonosobo, Jawa Tengah
+            </p>
+          </div>
+          <div class="glass-light rounded-2xl p-5 flex gap-4">
+            <i
+              class="fa-solid fa-id-card text-2xl text-brand-600"
+              aria-hidden="true"
+            ></i>
+            <p><b>NPSN</b><br />69928149</p>
+          </div>
+          <div class="glass-light rounded-2xl p-5 flex gap-4">
+            <i
+              class="fa-solid fa-clock text-2xl text-brand-600"
+              aria-hidden="true"
+            ></i>
+            <p><b>Jam operasional</b><br />07:00 - 16:00 WIB</p>
+          </div>
+          <div class="glass-light rounded-2xl p-5 flex gap-4">
+            <i
+              class="fa-brands fa-whatsapp text-2xl text-brand-600"
+              aria-hidden="true"
+            ></i>
+            <p><b>WhatsApp</b><br />082136309792</p>
+          </div>
+        </div>
+        <!-- Formulir -> WhatsApp -->
+        <form
+          id="form-kontak"
+          novalidate
+          class="glass-light rounded-3xl p-6 md:p-8 space-y-4 reveal"
+        >
+          <h2 class="text-3xl font-extrabold text-brand-800">Kirim pesan</h2>
+          <div>
+            <label for="nama" class="font-semibold"
+              >Nama <span class="text-red-600">*</span></label
+            ><input
+              id="nama"
+              name="nama"
+              type="text"
+              class="mt-1 w-full rounded-xl border border-brand-300 bg-white px-4 py-3"
+            />
+            <p id="err-nama" class="hidden text-sm text-red-700 mt-1">
+              Nama wajib diisi.
+            </p>
+          </div>
+          <div>
+            <label for="asal" class="font-semibold"
+              >Asal/Instansi (opsional)</label
+            ><input
+              id="asal"
+              name="asal"
+              type="text"
+              class="mt-1 w-full rounded-xl border border-brand-300 bg-white px-4 py-3"
+            />
+          </div>
+          <div>
+            <label for="hp" class="font-semibold">Nomor HP (opsional)</label
+            ><input
+              id="hp"
+              name="hp"
+              type="tel"
+              class="mt-1 w-full rounded-xl border border-brand-300 bg-white px-4 py-3"
+            />
+          </div>
+          <div>
+            <label for="subjek" class="font-semibold"
+              >Subjek <span class="text-red-600">*</span></label
+            ><input
+              id="subjek"
+              name="subjek"
+              type="text"
+              class="mt-1 w-full rounded-xl border border-brand-300 bg-white px-4 py-3"
+            />
+            <p id="err-subjek" class="hidden text-sm text-red-700 mt-1">
+              Subjek wajib diisi.
+            </p>
+          </div>
+          <div>
+            <label for="pesan" class="font-semibold"
+              >Pesan <span class="text-red-600">*</span></label
+            ><textarea
+              id="pesan"
+              name="pesan"
+              rows="4"
+              class="mt-1 w-full rounded-xl border border-brand-300 bg-white px-4 py-3"
+            ></textarea>
+            <p id="err-pesan" class="hidden text-sm text-red-700 mt-1">
+              Pesan wajib diisi.
+            </p>
+          </div>
+          <button
+            type="submit"
+            class="w-full bg-brand-700 text-white font-bold py-3 rounded-full hover:bg-brand-800 transition"
+          >
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Kirim lewat
+            WhatsApp
+          </button>
+        </form>
+      </section>
 
-<!-- ===== GOOGLE MAPS =====
+      <!-- ===== GOOGLE MAPS =====
  Catatan: iframe memakai query alamat. Untuk lokasi yang lebih akurat, buka Google Maps > cari sekolah > Bagikan > Sematkan peta,
  lalu ganti nilai src di bawah dengan link embed resmi tersebut. -->
-<section class="max-w-6xl mx-auto px-4 pb-20 reveal"><div class="overflow-hidden rounded-3xl shadow-xl border border-brand-100">
- <iframe title="Peta lokasi MTs Jalaluddin Kumejing" class="w-full h-96" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-  src="https://www.google.com/maps?q=MTs+Jalaluddin+Kumejing,+Wadaslintang,+Wonosobo&output=embed"></iframe></div></section>
-</main>
-<!-- Footer disisipkan oleh js/main.js -->
-<div id="site-footer"></div>
-<script src="js/main.js"></script>
-</body></html>
+      <section class="max-w-6xl mx-auto px-4 pb-20 reveal">
+        <div
+          class="overflow-hidden rounded-3xl shadow-xl border border-brand-100"
+        >
+          <iframe
+            title="Peta lokasi MTs Jalaluddin Kumejing"
+            class="w-full h-96"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=MTs+Jalaluddin+Kumejing,+Wadaslintang,+Wonosobo&output=embed"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+    <!-- Footer disisipkan oleh js/main.js -->
+    <div id="site-footer"></div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
