@@ -92,22 +92,29 @@ const KAT = [
   "Ekstrakurikuler",
   "Keagamaan",
   "Acara Sekolah",
-  "Fasilitas",
 ];
-/* Ganti seed/URL pada foto() dengan foto asli, mis. assets/img/galeri-1.jpg */
+/* Ganti seed/URL pada foto() dengan foto asli, mis. img/galeri-1.jpg */
 const FOTO = [
+  // Kegiatan Belajar
+  ["Kegiatan pembelajaran siswa", 0],
   ["Belajar di kelas", 0],
-  ["Praktik komputer", 0],
-  ["Latihan pramuka", 1],
-  ["Hadroh dan rebana", 1],
-  ["Pengajian pagi", 2],
-  ["Tilawah Al-Qur'an", 2],
-  ["Upacara bendera", 3],
-  ["Pentas seni", 3],
-  ["Ruang kelas", 4],
-  ["Mushola madrasah", 4],
   ["Diskusi kelompok", 0],
-  ["Lomba futsal", 1],
+  // Ekstrakurikuler
+  ["Ekstrakurikuler Pramuka", 1],
+  ["Ekstrakurikuler Silat Pagar Nusa", 1],
+  // Keagamaan
+  ["Shalat Dhuha", 2],
+  ["Pembiasaan Membaca Al-Qur'an", 2],
+  ["Pembiasaan Pembacaan Dziba' Al-Berzanji", 2],
+  ["Ziarah", 2],
+  // Acara Sekolah
+  ["Upacara Bendera", 3],
+  ["Upacara Memperingati Hari Kemerdekaan", 3],
+  ["Upacara Memperingati Hari Sumpah Pemuda", 3],
+  ["Upacara Memperingati Hari Guru", 3],
+  ["CKG - Cek Kesehatan Gratis bersama Petugas Puskesmas Wadaslintang", 3],
+  ["MATAMUDA (Masa Ta'aruf Murid Madrasah)", 3],
+  ["Market Day", 3],
 ];
 const grid = document.getElementById("galeri-grid");
 if (grid) {
