@@ -1,35 +1,151 @@
 /* ===== Variabel tema (ubah warna di sini; palet Tailwind ada di tailwind.config tiap halaman) ===== */
-:root{--hijau:#059669;--hijau-tua:#022c22;--emas:#fbbf24;--krem:#fffbeb}
+:root {
+  --hijau: #059669;
+  --hijau-tua: #022c22;
+  --emas: #fbbf24;
+  --krem: #fffbeb;
+}
 /* Fokus keyboard terlihat */
-:focus-visible{outline:3px solid var(--emas);outline-offset:3px;border-radius:6px}
+:focus-visible {
+  outline: 3px solid var(--emas);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
 /* Hero beranda: background-image lewat CSS + overlay gradient hijau */
 /* GANTI foto hero: ubah URL gambar di bawah, mis. url('assets/img/hero.jpg') */
-.hero-bg{background-image:linear-gradient(115deg,rgba(2,44,34,.92) 0%,rgba(4,120,87,.72) 55%,rgba(2,44,34,.55) 100%),url('https://picsum.photos/seed/madrasah-hero/1600/900');background-size:cover;background-position:center;background-color:var(--hijau-tua)}
-.page-hero{background-image:linear-gradient(115deg,rgba(2,44,34,.94),rgba(6,95,70,.8)),url('https://picsum.photos/seed/madrasah-head/1600/500');background-size:cover;background-position:center;background-color:var(--hijau-tua)}
+.hero-bg {
+  background-image:
+    linear-gradient(
+      115deg,
+      rgba(2, 44, 34, 0.92) 0%,
+      rgba(4, 120, 87, 0.72) 55%,
+      rgba(2, 44, 34, 0.55) 100%
+    ),
+    url("/img/sekolah.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-color: var(--hijau-tua);
+}
+.page-hero {
+  background-image:
+    linear-gradient(115deg, rgba(2, 44, 34, 0.94), rgba(6, 95, 70, 0.8)),
+    url("/img/sekolah.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-color: var(--hijau-tua);
+}
 /* Pola islami halus (bintang segi delapan) */
-.pola{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 4l6 14 14-6-6 14 14 6-14 6 6 14-14-6-6 14-6-14-14 6 6-14-14-6 14-6-6-14 14 6z' fill='none' stroke='%23fbbf24' stroke-opacity='.18'/%3E%3C/svg%3E")}
+.pola {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 4l6 14 14-6-6 14 14 6-14 6 6 14-14-6-6 14-6-14-14 6 6-14-14-6 14-6-6-14 14 6z' fill='none' stroke='%23fbbf24' stroke-opacity='.18'/%3E%3C/svg%3E");
+}
 /* Glassmorphism */
-.glass{background:rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.25)}
-.glass-light{background:rgba(255,255,255,.75);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(16,185,129,.18)}
+.glass {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+.glass-light {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(16, 185, 129, 0.18);
+}
 /* Hover kartu */
-.card-hover{transition:transform .3s,box-shadow .3s}
-.card-hover:hover{transform:translateY(-6px);box-shadow:0 18px 40px -12px rgba(5,150,105,.45)}
+.card-hover {
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px -12px rgba(5, 150, 105, 0.45);
+}
 /* Blob dekoratif */
-.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;pointer-events:none}
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.45;
+  pointer-events: none;
+}
 /* Scroll reveal */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
-.reveal.show{opacity:1;transform:none}
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s,
+    transform 0.7s;
+}
+.reveal.show {
+  opacity: 1;
+  transform: none;
+}
 /* Marquee */
-.marquee{display:flex;width:max-content;animation:geser 28s linear infinite}
-@keyframes geser{to{transform:translateX(-50%)}}
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: geser 28s linear infinite;
+}
+@keyframes geser {
+  to {
+    transform: translateX(-50%);
+  }
+}
 /* Org chart: garis penghubung */
-.garis-v{width:2px;height:36px;margin:0 auto;background:linear-gradient(var(--hijau),var(--emas))}
-.org-grid{position:relative;padding-top:28px}
-.org-grid::before{content:"";position:absolute;top:0;left:8%;right:8%;height:2px;background:var(--emas)}
-@media(max-width:767px){.org-grid::before{display:none}.org-grid{padding-top:0}}
+.garis-v {
+  width: 2px;
+  height: 36px;
+  margin: 0 auto;
+  background: linear-gradient(var(--hijau), var(--emas));
+}
+.org-grid {
+  position: relative;
+  padding-top: 28px;
+}
+.org-grid::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: var(--emas);
+}
+@media (max-width: 767px) {
+  .org-grid::before {
+    display: none;
+  }
+  .org-grid {
+    padding-top: 0;
+  }
+}
 /* Galeri */
-.g-item{transition:opacity .35s,transform .35s}
-.g-item.hide{display:none}
-#lightbox{display:none}#lightbox.open{display:flex}
+.g-item {
+  transition:
+    opacity 0.35s,
+    transform 0.35s;
+}
+.g-item.hide {
+  display: none;
+}
+#lightbox {
+  display: none;
+}
+#lightbox.open {
+  display: flex;
+}
 /* Hormati preferensi kurangi gerak */
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .marquee {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,5 +1,5 @@
 /* ===== KONFIGURASI: GANTI NOMOR WHATSAPP (format internasional tanpa +, mis. 628123456789) ===== */
-const NOMOR_WA = "082136309792"; // [ISI_NOMOR_WA]
+const NOMOR_WA = "08132648959"; // [ISI_NOMOR_WA]
 
 /* ===== Gambar cadangan bila foto gagal dimuat ===== */
 const FALLBACK =
@@ -48,7 +48,7 @@ const halaman = document.body.dataset.page;
 document.getElementById("site-header").innerHTML = `
 <header class="fixed top-0 inset-x-0 z-50 glass-light shadow-sm">
  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="Navigasi utama">
-  <a href="index.html" class="font-extrabold text-brand-800 text-lg flex items-center gap-2"><span class="text-2xl" aria-hidden="true"><img src="img/logo.png" alt="Logo MTs Jalaluddin" class="w-10 h-10"></span> MTs Jalaluddin</a>
+  <a href="index.html" class="font-extrabold text-brand-800 text-lg flex items-center gap-2"><span class="text-2xl" aria-hidden="true"><img src="img/logo.png" alt="Logo MTs Jalaluddin" class="w-10 h-10"></span> MTs Jalaluddin Kumejing</a>
   <ul class="hidden md:flex gap-1">${MENU.map((m) => `<li><a href="${m[0]}" ${halaman === m[2] ? 'aria-current="page"' : ""} class="px-4 py-2 rounded-full font-semibold transition ${halaman === m[2] ? "bg-brand-700 text-white" : "text-brand-900 hover:bg-brand-100"}">${m[1]}</a></li>`).join("")}</ul>
   <button id="burger" class="md:hidden w-11 h-11 rounded-lg text-brand-800 text-xl" aria-label="Buka menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
  </nav>
